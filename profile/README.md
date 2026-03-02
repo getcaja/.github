@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/getcaja/caja/main/caja-icon.png" alt="Caja" width="80" />
+  <img src="https://raw.githubusercontent.com/getcaja/caja/main/caja-symbol.png" alt="Caja" width="80" />
 </p>
 
 <h3 align="center">Design Is Code</h3>
